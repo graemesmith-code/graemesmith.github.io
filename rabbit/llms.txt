@@ -5,7 +5,8 @@
 ## Read and download
 
 - [Static catalog](https://graemesmith.com/rabbit/sources/): alphabetized HTML pages with up to 70 public sources each, requiring no JavaScript or sign-in.
-- [Current catalog JSON](https://rabbit-source-catalog.automatic-de-6954.chatgpt.site/api/catalog): live catalog, with source records, access methods, and mappings.
+- [Public JSON snapshot](https://graemesmith.com/rabbit/catalog.json): the full public directory in a single file on this domain. No sign-in, API key, or JavaScript required. Check `snapshotDate` for its vintage.
+- [Live catalog JSON](https://rabbit-source-catalog.automatic-de-6954.chatgpt.site/api/catalog): live catalog, with source records, access methods, and mappings.
 - [Public change log JSON](https://rabbit-source-catalog.automatic-de-6954.chatgpt.site/api/changes): approved changes.
 - [Interactive catalog](https://graemesmith.com/rabbit/): optional JavaScript interface for people.
 
@@ -13,5 +14,5 @@
 
 - systems: source ID, name, publisher, location, topic and entry URL.
 - accessPoints: access methods, linked to the source by systemId. These can include direct, API, bulk or documentation URLs.
-- mappings: subject and jurisdiction coverage. candidates are not equivalent to verified sources.
+- mappings: subject and jurisdiction coverage. The static JSON excludes candidate proposals and review notes.
 - Cite source IDs and publisher URLs. Check the original publisher for current availability, terms and coverage. Historical verification is not a fresh access check.
