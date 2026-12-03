@@ -13,6 +13,7 @@ from urllib.request import urlopen
 
 API = "https://rabbit-source-catalog.automatic-de-6954.chatgpt.site/api/catalog"
 ROOT = "/rabbit/sources/"
+AGENT_INDEX = "https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/index.html"
 SIZE = 70
 CSS = """body{max-width:64rem;margin:auto;padding:1rem 1.25rem 3rem;
 background:#f7f5ed;color:#2d332b;font:17px/1.5 Georgia,serif}
@@ -30,15 +31,15 @@ def safe_url(v):
         return ""
     return escape(v, quote=True) if p.scheme in ("https", "http") and p.netloc and not p.username and not p.password else ""
 def page(title, slug, body, previous=None, following=None):
-    rel = "".join(f'<link rel="{name}" href="{ROOT}{path}">' for name,path in (
+    rel = "".join(f'<link rel="{name}" href="{path}">' for name,path in (
         ("prev",previous),("next",following)) if path)
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><meta name="description" content="Rabbit public-record sources for journalists and researchers. No JavaScript required.">
-<link rel="canonical" href="https://graemesmith.com{ROOT}{slug}"><link rel="alternate" type="application/json" href="{API}">{rel}
+<link rel="canonical" href="https://graemesmith.com{ROOT}{slug}">{rel}
 <style>{CSS}</style></head>
 <body><main>
-<nav aria-label="Rabbit navigation"><a href="/rabbit/">Rabbit home</a><a href="{ROOT}">All source pages</a><a href="{API}">Live JSON</a></nav>
+<nav aria-label="Rabbit navigation"><a href="/rabbit/">Rabbit home</a><a href="{ROOT}">All source pages</a><a href="{AGENT_INDEX}">AI-agent index on GitHub</a></nav>
 <h1>{title}</h1>
 {body}
 </main></body></html>
@@ -69,7 +70,7 @@ def build(data, day, out):
         body=f'<p>Snapshot: <time datetime="{day}">{day}</time>. Sources {start}–{end} of {len(sources):,}, sorted by name.</p>\n<ul>\n'+"\n".join(rows)+f'\n</ul><nav aria-label="Source pages">{nav}</nav>'
         (out/names[i]).write_text(page(f"Rabbit: sources {start}–{end}",names[i],body,before,after),encoding="utf-8")
     intro=f"""<p>JavaScript-free directory of {len(sources):,} public sources as of <time datetime="{day}">{day}</time>. Each entry gives the Rabbit source ID, name, publisher link if listed, jurisdiction, subject and access type.</p>
-<p>The source pages are sorted by name. Use the <a href="{API}">live JSON export</a> for newer entries, full metadata and access methods. Rabbit lists where to look; it does not host the underlying records.</p>
+<p>For AI agents: <a href="{AGENT_INDEX}">open this index on GitHub</a>, then follow the page links there. The source pages are sorted by name. Rabbit lists where to look; it does not host the underlying records.</p>
 <h2>Source pages</h2><ol>\n"""+"\n".join(index)+"\n</ol>"
     (out/"index.html").write_text(page("Rabbit: static catalog of public-record sources","",intro),encoding="utf-8")
     for old in out.glob("page-*.html"):
