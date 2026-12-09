@@ -6,7 +6,7 @@ Rabbit is a directory of public-record sources. The records themselves live with
 
 [Open the static catalog index on GitHub](https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/index.html)
 
-No sign-in, API key, or JavaScript is needed. The index lists 24 small pages covering 1,686 sources in the December 8, 2026 snapshot. Check the index for the latest snapshot date and count.
+No sign-in, API key, or JavaScript is needed. The index lists 24 small pages covering 1,692 sources in the December 9, 2026 snapshot. Check the index for the latest snapshot date and count.
 
 1. Open the index. Follow the links to the source pages you need, one page at a time.
 2. Resolve relative links such as `page-01.html` against the GitHub index URL. For example: [page 1](https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/page-01.html).
