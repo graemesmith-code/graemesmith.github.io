@@ -1,0 +1,1783 @@
+{
+  "count": 254,
+  "slices": [
+    {
+      "slug": "global-multi-jurisdiction",
+      "label": "Global / multi-jurisdiction",
+      "count": 269,
+      "path": "by-country/global-multi-jurisdiction.json",
+      "bytes": 110074
+    },
+    {
+      "slug": "united-kingdom",
+      "label": "United Kingdom",
+      "count": 144,
+      "path": "by-country/united-kingdom.json",
+      "bytes": 49833
+    },
+    {
+      "slug": "united-states",
+      "label": "United States",
+      "count": 140,
+      "path": "by-country/united-states.json",
+      "bytes": 53825
+    },
+    {
+      "slug": "canada",
+      "label": "Canada",
+      "count": 75,
+      "path": "by-country/canada.json",
+      "bytes": 33027
+    },
+    {
+      "slug": "australia",
+      "label": "Australia",
+      "count": 41,
+      "path": "by-country/australia.json",
+      "bytes": 15436
+    },
+    {
+      "slug": "european-union-eea",
+      "label": "European Union / EEA",
+      "count": 37,
+      "path": "by-country/european-union-eea.json",
+      "bytes": 13012
+    },
+    {
+      "slug": "france",
+      "label": "France",
+      "count": 33,
+      "path": "by-country/france.json",
+      "bytes": 11826
+    },
+    {
+      "slug": "brazil",
+      "label": "Brazil",
+      "count": 26,
+      "path": "by-country/brazil.json",
+      "bytes": 9183
+    },
+    {
+      "slug": "germany",
+      "label": "Germany",
+      "count": 24,
+      "path": "by-country/germany.json",
+      "bytes": 8952
+    },
+    {
+      "slug": "new-zealand",
+      "label": "New Zealand",
+      "count": 24,
+      "path": "by-country/new-zealand.json",
+      "bytes": 8018
+    },
+    {
+      "slug": "japan",
+      "label": "Japan",
+      "count": 22,
+      "path": "by-country/japan.json",
+      "bytes": 7092
+    },
+    {
+      "slug": "netherlands",
+      "label": "Netherlands",
+      "count": 22,
+      "path": "by-country/netherlands.json",
+      "bytes": 7383
+    },
+    {
+      "slug": "hong-kong-sar-china",
+      "label": "Hong Kong SAR China",
+      "count": 20,
+      "path": "by-country/hong-kong-sar-china.json",
+      "bytes": 6791
+    },
+    {
+      "slug": "india",
+      "label": "India",
+      "count": 19,
+      "path": "by-country/india.json",
+      "bytes": 5398
+    },
+    {
+      "slug": "italy",
+      "label": "Italy",
+      "count": 18,
+      "path": "by-country/italy.json",
+      "bytes": 6326
+    },
+    {
+      "slug": "spain",
+      "label": "Spain",
+      "count": 17,
+      "path": "by-country/spain.json",
+      "bytes": 5375
+    },
+    {
+      "slug": "international",
+      "label": "International",
+      "count": 16,
+      "path": "by-country/international.json",
+      "bytes": 8532
+    },
+    {
+      "slug": "singapore",
+      "label": "Singapore",
+      "count": 16,
+      "path": "by-country/singapore.json",
+      "bytes": 4774
+    },
+    {
+      "slug": "south-africa",
+      "label": "South Africa",
+      "count": 16,
+      "path": "by-country/south-africa.json",
+      "bytes": 5355
+    },
+    {
+      "slug": "canada-ontario",
+      "label": "Canada — Ontario",
+      "count": 15,
+      "path": "by-country/canada-ontario.json",
+      "bytes": 6325
+    },
+    {
+      "slug": "argentina",
+      "label": "Argentina",
+      "count": 14,
+      "path": "by-country/argentina.json",
+      "bytes": 4478
+    },
+    {
+      "slug": "chile",
+      "label": "Chile",
+      "count": 14,
+      "path": "by-country/chile.json",
+      "bytes": 4212
+    },
+    {
+      "slug": "finland",
+      "label": "Finland",
+      "count": 14,
+      "path": "by-country/finland.json",
+      "bytes": 4967
+    },
+    {
+      "slug": "ireland",
+      "label": "Ireland",
+      "count": 14,
+      "path": "by-country/ireland.json",
+      "bytes": 4156
+    },
+    {
+      "slug": "sweden",
+      "label": "Sweden",
+      "count": 14,
+      "path": "by-country/sweden.json",
+      "bytes": 4973
+    },
+    {
+      "slug": "global",
+      "label": "Global",
+      "count": 13,
+      "path": "by-country/global.json",
+      "bytes": 6824
+    },
+    {
+      "slug": "norway",
+      "label": "Norway",
+      "count": 13,
+      "path": "by-country/norway.json",
+      "bytes": 4032
+    },
+    {
+      "slug": "regional-multi-jurisdiction",
+      "label": "Regional / multi-jurisdiction",
+      "count": 13,
+      "path": "by-country/regional-multi-jurisdiction.json",
+      "bytes": 4511
+    },
+    {
+      "slug": "south-korea",
+      "label": "South Korea",
+      "count": 13,
+      "path": "by-country/south-korea.json",
+      "bytes": 4322
+    },
+    {
+      "slug": "canada-british-columbia",
+      "label": "Canada — British Columbia",
+      "count": 12,
+      "path": "by-country/canada-british-columbia.json",
+      "bytes": 5048
+    },
+    {
+      "slug": "european-union",
+      "label": "European Union",
+      "count": 12,
+      "path": "by-country/european-union.json",
+      "bytes": 6647
+    },
+    {
+      "slug": "switzerland",
+      "label": "Switzerland",
+      "count": 12,
+      "path": "by-country/switzerland.json",
+      "bytes": 4053
+    },
+    {
+      "slug": "colombia",
+      "label": "Colombia",
+      "count": 11,
+      "path": "by-country/colombia.json",
+      "bytes": 3760
+    },
+    {
+      "slug": "czechia",
+      "label": "Czechia",
+      "count": 11,
+      "path": "by-country/czechia.json",
+      "bytes": 3598
+    },
+    {
+      "slug": "denmark",
+      "label": "Denmark",
+      "count": 10,
+      "path": "by-country/denmark.json",
+      "bytes": 2839
+    },
+    {
+      "slug": "mexico",
+      "label": "Mexico",
+      "count": 10,
+      "path": "by-country/mexico.json",
+      "bytes": 3116
+    },
+    {
+      "slug": "other-unresolved",
+      "label": "Other / unresolved",
+      "count": 10,
+      "path": "by-country/other-unresolved.json",
+      "bytes": 4434
+    },
+    {
+      "slug": "taiwan",
+      "label": "Taiwan",
+      "count": 10,
+      "path": "by-country/taiwan.json",
+      "bytes": 3130
+    },
+    {
+      "slug": "nigeria",
+      "label": "Nigeria",
+      "count": 9,
+      "path": "by-country/nigeria.json",
+      "bytes": 2458
+    },
+    {
+      "slug": "poland",
+      "label": "Poland",
+      "count": 9,
+      "path": "by-country/poland.json",
+      "bytes": 3141
+    },
+    {
+      "slug": "austria",
+      "label": "Austria",
+      "count": 8,
+      "path": "by-country/austria.json",
+      "bytes": 2344
+    },
+    {
+      "slug": "canada-alberta",
+      "label": "Canada — Alberta",
+      "count": 8,
+      "path": "by-country/canada-alberta.json",
+      "bytes": 3477
+    },
+    {
+      "slug": "canada-nova-scotia",
+      "label": "Canada — Nova Scotia",
+      "count": 8,
+      "path": "by-country/canada-nova-scotia.json",
+      "bytes": 2848
+    },
+    {
+      "slug": "peru",
+      "label": "Peru",
+      "count": 8,
+      "path": "by-country/peru.json",
+      "bytes": 2473
+    },
+    {
+      "slug": "portugal",
+      "label": "Portugal",
+      "count": 8,
+      "path": "by-country/portugal.json",
+      "bytes": 2250
+    },
+    {
+      "slug": "belgium",
+      "label": "Belgium",
+      "count": 7,
+      "path": "by-country/belgium.json",
+      "bytes": 1974
+    },
+    {
+      "slug": "canada-qu-bec",
+      "label": "Canada — Québec",
+      "count": 7,
+      "path": "by-country/canada-qu-bec.json",
+      "bytes": 2823
+    },
+    {
+      "slug": "estonia",
+      "label": "Estonia",
+      "count": 7,
+      "path": "by-country/estonia.json",
+      "bytes": 2197
+    },
+    {
+      "slug": "europe",
+      "label": "Europe",
+      "count": 7,
+      "path": "by-country/europe.json",
+      "bytes": 3709
+    },
+    {
+      "slug": "israel",
+      "label": "Israel",
+      "count": 7,
+      "path": "by-country/israel.json",
+      "bytes": 2074
+    },
+    {
+      "slug": "kenya",
+      "label": "Kenya",
+      "count": 7,
+      "path": "by-country/kenya.json",
+      "bytes": 1827
+    },
+    {
+      "slug": "romania",
+      "label": "Romania",
+      "count": 7,
+      "path": "by-country/romania.json",
+      "bytes": 1894
+    },
+    {
+      "slug": "australia-new-south-wales",
+      "label": "Australia — New South Wales",
+      "count": 6,
+      "path": "by-country/australia-new-south-wales.json",
+      "bytes": 1888
+    },
+    {
+      "slug": "canada-saskatchewan",
+      "label": "Canada — Saskatchewan",
+      "count": 6,
+      "path": "by-country/canada-saskatchewan.json",
+      "bytes": 2135
+    },
+    {
+      "slug": "croatia",
+      "label": "Croatia",
+      "count": 6,
+      "path": "by-country/croatia.json",
+      "bytes": 1609
+    },
+    {
+      "slug": "ghana",
+      "label": "Ghana",
+      "count": 6,
+      "path": "by-country/ghana.json",
+      "bytes": 1919
+    },
+    {
+      "slug": "greece",
+      "label": "Greece",
+      "count": 6,
+      "path": "by-country/greece.json",
+      "bytes": 1640
+    },
+    {
+      "slug": "malta",
+      "label": "Malta",
+      "count": 6,
+      "path": "by-country/malta.json",
+      "bytes": 1746
+    },
+    {
+      "slug": "ukraine",
+      "label": "Ukraine",
+      "count": 6,
+      "path": "by-country/ukraine.json",
+      "bytes": 1914
+    },
+    {
+      "slug": "uruguay",
+      "label": "Uruguay",
+      "count": 6,
+      "path": "by-country/uruguay.json",
+      "bytes": 1834
+    },
+    {
+      "slug": "canada-newfoundland-and-labrador",
+      "label": "Canada — Newfoundland and Labrador",
+      "count": 5,
+      "path": "by-country/canada-newfoundland-and-labrador.json",
+      "bytes": 2083
+    },
+    {
+      "slug": "canada-yukon",
+      "label": "Canada — Yukon",
+      "count": 5,
+      "path": "by-country/canada-yukon.json",
+      "bytes": 1909
+    },
+    {
+      "slug": "china",
+      "label": "China",
+      "count": 5,
+      "path": "by-country/china.json",
+      "bytes": 1305
+    },
+    {
+      "slug": "gibraltar",
+      "label": "Gibraltar",
+      "count": 5,
+      "path": "by-country/gibraltar.json",
+      "bytes": 1403
+    },
+    {
+      "slug": "guernsey",
+      "label": "Guernsey",
+      "count": 5,
+      "path": "by-country/guernsey.json",
+      "bytes": 1419
+    },
+    {
+      "slug": "iceland",
+      "label": "Iceland",
+      "count": 5,
+      "path": "by-country/iceland.json",
+      "bytes": 1398
+    },
+    {
+      "slug": "isle-of-man",
+      "label": "Isle of Man",
+      "count": 5,
+      "path": "by-country/isle-of-man.json",
+      "bytes": 1500
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "count": 5,
+      "path": "by-country/jersey.json",
+      "bytes": 1519
+    },
+    {
+      "slug": "latvia",
+      "label": "Latvia",
+      "count": 5,
+      "path": "by-country/latvia.json",
+      "bytes": 1459
+    },
+    {
+      "slug": "lithuania",
+      "label": "Lithuania",
+      "count": 5,
+      "path": "by-country/lithuania.json",
+      "bytes": 1480
+    },
+    {
+      "slug": "malaysia",
+      "label": "Malaysia",
+      "count": 5,
+      "path": "by-country/malaysia.json",
+      "bytes": 1365
+    },
+    {
+      "slug": "philippines",
+      "label": "Philippines",
+      "count": 5,
+      "path": "by-country/philippines.json",
+      "bytes": 1983
+    },
+    {
+      "slug": "saudi-arabia",
+      "label": "Saudi Arabia",
+      "count": 5,
+      "path": "by-country/saudi-arabia.json",
+      "bytes": 1429
+    },
+    {
+      "slug": "t-rkiye",
+      "label": "Türkiye",
+      "count": 5,
+      "path": "by-country/t-rkiye.json",
+      "bytes": 1340
+    },
+    {
+      "slug": "australia-queensland",
+      "label": "Australia — Queensland",
+      "count": 4,
+      "path": "by-country/australia-queensland.json",
+      "bytes": 1249
+    },
+    {
+      "slug": "australia-western-australia",
+      "label": "Australia — Western Australia",
+      "count": 4,
+      "path": "by-country/australia-western-australia.json",
+      "bytes": 1545
+    },
+    {
+      "slug": "bolivia",
+      "label": "Bolivia",
+      "count": 4,
+      "path": "by-country/bolivia.json",
+      "bytes": 1126
+    },
+    {
+      "slug": "canada-new-brunswick",
+      "label": "Canada — New Brunswick",
+      "count": 4,
+      "path": "by-country/canada-new-brunswick.json",
+      "bytes": 1510
+    },
+    {
+      "slug": "canada-northwest-territories",
+      "label": "Canada — Northwest Territories",
+      "count": 4,
+      "path": "by-country/canada-northwest-territories.json",
+      "bytes": 1652
+    },
+    {
+      "slug": "cyprus",
+      "label": "Cyprus",
+      "count": 4,
+      "path": "by-country/cyprus.json",
+      "bytes": 1227
+    },
+    {
+      "slug": "hungary",
+      "label": "Hungary",
+      "count": 4,
+      "path": "by-country/hungary.json",
+      "bytes": 1104
+    },
+    {
+      "slug": "indonesia",
+      "label": "Indonesia",
+      "count": 4,
+      "path": "by-country/indonesia.json",
+      "bytes": 1044
+    },
+    {
+      "slug": "kosovo",
+      "label": "Kosovo",
+      "count": 4,
+      "path": "by-country/kosovo.json",
+      "bytes": 1011
+    },
+    {
+      "slug": "luxembourg",
+      "label": "Luxembourg",
+      "count": 4,
+      "path": "by-country/luxembourg.json",
+      "bytes": 1524
+    },
+    {
+      "slug": "moldova",
+      "label": "Moldova",
+      "count": 4,
+      "path": "by-country/moldova.json",
+      "bytes": 1070
+    },
+    {
+      "slug": "montenegro",
+      "label": "Montenegro",
+      "count": 4,
+      "path": "by-country/montenegro.json",
+      "bytes": 1113
+    },
+    {
+      "slug": "serbia",
+      "label": "Serbia",
+      "count": 4,
+      "path": "by-country/serbia.json",
+      "bytes": 1209
+    },
+    {
+      "slug": "slovenia",
+      "label": "Slovenia",
+      "count": 4,
+      "path": "by-country/slovenia.json",
+      "bytes": 1146
+    },
+    {
+      "slug": "united-arab-emirates-dubai",
+      "label": "United Arab Emirates — Dubai",
+      "count": 4,
+      "path": "by-country/united-arab-emirates-dubai.json",
+      "bytes": 1273
+    },
+    {
+      "slug": "united-kingdom-scotland",
+      "label": "United Kingdom — Scotland",
+      "count": 4,
+      "path": "by-country/united-kingdom-scotland.json",
+      "bytes": 1348
+    },
+    {
+      "slug": "albania",
+      "label": "Albania",
+      "count": 3,
+      "path": "by-country/albania.json",
+      "bytes": 846
+    },
+    {
+      "slug": "australia-south-australia",
+      "label": "Australia — South Australia",
+      "count": 3,
+      "path": "by-country/australia-south-australia.json",
+      "bytes": 956
+    },
+    {
+      "slug": "australia-victoria",
+      "label": "Australia — Victoria",
+      "count": 3,
+      "path": "by-country/australia-victoria.json",
+      "bytes": 881
+    },
+    {
+      "slug": "bahrain",
+      "label": "Bahrain",
+      "count": 3,
+      "path": "by-country/bahrain.json",
+      "bytes": 868
+    },
+    {
+      "slug": "belize",
+      "label": "Belize",
+      "count": 3,
+      "path": "by-country/belize.json",
+      "bytes": 842
+    },
+    {
+      "slug": "bermuda",
+      "label": "Bermuda",
+      "count": 3,
+      "path": "by-country/bermuda.json",
+      "bytes": 813
+    },
+    {
+      "slug": "bulgaria",
+      "label": "Bulgaria",
+      "count": 3,
+      "path": "by-country/bulgaria.json",
+      "bytes": 939
+    },
+    {
+      "slug": "canada-manitoba",
+      "label": "Canada — Manitoba",
+      "count": 3,
+      "path": "by-country/canada-manitoba.json",
+      "bytes": 1136
+    },
+    {
+      "slug": "canada-prince-edward-island",
+      "label": "Canada — Prince Edward Island",
+      "count": 3,
+      "path": "by-country/canada-prince-edward-island.json",
+      "bytes": 1165
+    },
+    {
+      "slug": "cayman-islands",
+      "label": "Cayman Islands",
+      "count": 3,
+      "path": "by-country/cayman-islands.json",
+      "bytes": 858
+    },
+    {
+      "slug": "ecuador",
+      "label": "Ecuador",
+      "count": 3,
+      "path": "by-country/ecuador.json",
+      "bytes": 1032
+    },
+    {
+      "slug": "liberia",
+      "label": "Liberia",
+      "count": 3,
+      "path": "by-country/liberia.json",
+      "bytes": 770
+    },
+    {
+      "slug": "liechtenstein",
+      "label": "Liechtenstein",
+      "count": 3,
+      "path": "by-country/liechtenstein.json",
+      "bytes": 1016
+    },
+    {
+      "slug": "mauritius",
+      "label": "Mauritius",
+      "count": 3,
+      "path": "by-country/mauritius.json",
+      "bytes": 857
+    },
+    {
+      "slug": "north-macedonia",
+      "label": "North Macedonia",
+      "count": 3,
+      "path": "by-country/north-macedonia.json",
+      "bytes": 894
+    },
+    {
+      "slug": "pakistan",
+      "label": "Pakistan",
+      "count": 3,
+      "path": "by-country/pakistan.json",
+      "bytes": 1170
+    },
+    {
+      "slug": "panama",
+      "label": "Panama",
+      "count": 3,
+      "path": "by-country/panama.json",
+      "bytes": 866
+    },
+    {
+      "slug": "russia",
+      "label": "Russia",
+      "count": 3,
+      "path": "by-country/russia.json",
+      "bytes": 814
+    },
+    {
+      "slug": "seychelles",
+      "label": "Seychelles",
+      "count": 3,
+      "path": "by-country/seychelles.json",
+      "bytes": 792
+    },
+    {
+      "slug": "slovakia",
+      "label": "Slovakia",
+      "count": 3,
+      "path": "by-country/slovakia.json",
+      "bytes": 949
+    },
+    {
+      "slug": "united-arab-emirates",
+      "label": "United Arab Emirates",
+      "count": 3,
+      "path": "by-country/united-arab-emirates.json",
+      "bytes": 937
+    },
+    {
+      "slug": "united-kingdom-england",
+      "label": "United Kingdom — England",
+      "count": 3,
+      "path": "by-country/united-kingdom-england.json",
+      "bytes": 1180
+    },
+    {
+      "slug": "united-kingdom-northern-ireland",
+      "label": "United Kingdom — Northern Ireland",
+      "count": 3,
+      "path": "by-country/united-kingdom-northern-ireland.json",
+      "bytes": 1029
+    },
+    {
+      "slug": "united-states-new-jersey",
+      "label": "United States — New Jersey",
+      "count": 3,
+      "path": "by-country/united-states-new-jersey.json",
+      "bytes": 889
+    },
+    {
+      "slug": "vanuatu",
+      "label": "Vanuatu",
+      "count": 3,
+      "path": "by-country/vanuatu.json",
+      "bytes": 839
+    },
+    {
+      "slug": "viet-nam",
+      "label": "Viet Nam",
+      "count": 3,
+      "path": "by-country/viet-nam.json",
+      "bytes": 915
+    },
+    {
+      "slug": "andorra",
+      "label": "Andorra",
+      "count": 2,
+      "path": "by-country/andorra.json",
+      "bytes": 615
+    },
+    {
+      "slug": "armenia",
+      "label": "Armenia",
+      "count": 2,
+      "path": "by-country/armenia.json",
+      "bytes": 529
+    },
+    {
+      "slug": "australia-australian-capital-territory",
+      "label": "Australia — Australian Capital Territory",
+      "count": 2,
+      "path": "by-country/australia-australian-capital-territory.json",
+      "bytes": 765
+    },
+    {
+      "slug": "australia-northern-territory",
+      "label": "Australia — Northern Territory",
+      "count": 2,
+      "path": "by-country/australia-northern-territory.json",
+      "bytes": 680
+    },
+    {
+      "slug": "australia-tasmania",
+      "label": "Australia — Tasmania",
+      "count": 2,
+      "path": "by-country/australia-tasmania.json",
+      "bytes": 587
+    },
+    {
+      "slug": "bahamas",
+      "label": "Bahamas",
+      "count": 2,
+      "path": "by-country/bahamas.json",
+      "bytes": 559
+    },
+    {
+      "slug": "belarus",
+      "label": "Belarus",
+      "count": 2,
+      "path": "by-country/belarus.json",
+      "bytes": 602
+    },
+    {
+      "slug": "bosnia-herzegovina",
+      "label": "Bosnia & Herzegovina",
+      "count": 2,
+      "path": "by-country/bosnia-herzegovina.json",
+      "bytes": 625
+    },
+    {
+      "slug": "botswana",
+      "label": "Botswana",
+      "count": 2,
+      "path": "by-country/botswana.json",
+      "bytes": 571
+    },
+    {
+      "slug": "british-virgin-islands",
+      "label": "British Virgin Islands",
+      "count": 2,
+      "path": "by-country/british-virgin-islands.json",
+      "bytes": 654
+    },
+    {
+      "slug": "canada-nunavut",
+      "label": "Canada — Nunavut",
+      "count": 2,
+      "path": "by-country/canada-nunavut.json",
+      "bytes": 780
+    },
+    {
+      "slug": "cook-islands",
+      "label": "Cook Islands",
+      "count": 2,
+      "path": "by-country/cook-islands.json",
+      "bytes": 576
+    },
+    {
+      "slug": "costa-rica",
+      "label": "Costa Rica",
+      "count": 2,
+      "path": "by-country/costa-rica.json",
+      "bytes": 556
+    },
+    {
+      "slug": "dominican-republic",
+      "label": "Dominican Republic",
+      "count": 2,
+      "path": "by-country/dominican-republic.json",
+      "bytes": 648
+    },
+    {
+      "slug": "georgia",
+      "label": "Georgia",
+      "count": 2,
+      "path": "by-country/georgia.json",
+      "bytes": 547
+    },
+    {
+      "slug": "jamaica",
+      "label": "Jamaica",
+      "count": 2,
+      "path": "by-country/jamaica.json",
+      "bytes": 583
+    },
+    {
+      "slug": "malaysia-labuan",
+      "label": "Malaysia — Labuan",
+      "count": 2,
+      "path": "by-country/malaysia-labuan.json",
+      "bytes": 769
+    },
+    {
+      "slug": "monaco",
+      "label": "Monaco",
+      "count": 2,
+      "path": "by-country/monaco.json",
+      "bytes": 542
+    },
+    {
+      "slug": "namibia",
+      "label": "Namibia",
+      "count": 2,
+      "path": "by-country/namibia.json",
+      "bytes": 546
+    },
+    {
+      "slug": "oman",
+      "label": "Oman",
+      "count": 2,
+      "path": "by-country/oman.json",
+      "bytes": 576
+    },
+    {
+      "slug": "papua-new-guinea",
+      "label": "Papua New Guinea",
+      "count": 2,
+      "path": "by-country/papua-new-guinea.json",
+      "bytes": 642
+    },
+    {
+      "slug": "qatar",
+      "label": "Qatar",
+      "count": 2,
+      "path": "by-country/qatar.json",
+      "bytes": 554
+    },
+    {
+      "slug": "rwanda",
+      "label": "Rwanda",
+      "count": 2,
+      "path": "by-country/rwanda.json",
+      "bytes": 654
+    },
+    {
+      "slug": "san-marino",
+      "label": "San Marino",
+      "count": 2,
+      "path": "by-country/san-marino.json",
+      "bytes": 566
+    },
+    {
+      "slug": "tanzania",
+      "label": "Tanzania",
+      "count": 2,
+      "path": "by-country/tanzania.json",
+      "bytes": 549
+    },
+    {
+      "slug": "thailand",
+      "label": "Thailand",
+      "count": 2,
+      "path": "by-country/thailand.json",
+      "bytes": 549
+    },
+    {
+      "slug": "uganda",
+      "label": "Uganda",
+      "count": 2,
+      "path": "by-country/uganda.json",
+      "bytes": 552
+    },
+    {
+      "slug": "united-arab-emirates-abu-dhabi",
+      "label": "United Arab Emirates — Abu Dhabi",
+      "count": 2,
+      "path": "by-country/united-arab-emirates-abu-dhabi.json",
+      "bytes": 674
+    },
+    {
+      "slug": "united-kingdom-wales",
+      "label": "United Kingdom — Wales",
+      "count": 2,
+      "path": "by-country/united-kingdom-wales.json",
+      "bytes": 722
+    },
+    {
+      "slug": "united-states-california",
+      "label": "United States — California",
+      "count": 2,
+      "path": "by-country/united-states-california.json",
+      "bytes": 653
+    },
+    {
+      "slug": "united-states-colorado",
+      "label": "United States — Colorado",
+      "count": 2,
+      "path": "by-country/united-states-colorado.json",
+      "bytes": 744
+    },
+    {
+      "slug": "united-states-delaware",
+      "label": "United States — Delaware",
+      "count": 2,
+      "path": "by-country/united-states-delaware.json",
+      "bytes": 648
+    },
+    {
+      "slug": "united-states-district-of-columbia",
+      "label": "United States — District of Columbia",
+      "count": 2,
+      "path": "by-country/united-states-district-of-columbia.json",
+      "bytes": 702
+    },
+    {
+      "slug": "united-states-florida",
+      "label": "United States — Florida",
+      "count": 2,
+      "path": "by-country/united-states-florida.json",
+      "bytes": 657
+    },
+    {
+      "slug": "united-states-illinois",
+      "label": "United States — Illinois",
+      "count": 2,
+      "path": "by-country/united-states-illinois.json",
+      "bytes": 612
+    },
+    {
+      "slug": "united-states-maine",
+      "label": "United States — Maine",
+      "count": 2,
+      "path": "by-country/united-states-maine.json",
+      "bytes": 667
+    },
+    {
+      "slug": "united-states-massachusetts",
+      "label": "United States — Massachusetts",
+      "count": 2,
+      "path": "by-country/united-states-massachusetts.json",
+      "bytes": 652
+    },
+    {
+      "slug": "united-states-nebraska",
+      "label": "United States — Nebraska",
+      "count": 2,
+      "path": "by-country/united-states-nebraska.json",
+      "bytes": 722
+    },
+    {
+      "slug": "united-states-new-york",
+      "label": "United States — New York",
+      "count": 2,
+      "path": "by-country/united-states-new-york.json",
+      "bytes": 733
+    },
+    {
+      "slug": "united-states-north-dakota",
+      "label": "United States — North Dakota",
+      "count": 2,
+      "path": "by-country/united-states-north-dakota.json",
+      "bytes": 696
+    },
+    {
+      "slug": "united-states-ohio",
+      "label": "United States — Ohio",
+      "count": 2,
+      "path": "by-country/united-states-ohio.json",
+      "bytes": 574
+    },
+    {
+      "slug": "united-states-pennsylvania",
+      "label": "United States — Pennsylvania",
+      "count": 2,
+      "path": "by-country/united-states-pennsylvania.json",
+      "bytes": 703
+    },
+    {
+      "slug": "united-states-south-carolina",
+      "label": "United States — South Carolina",
+      "count": 2,
+      "path": "by-country/united-states-south-carolina.json",
+      "bytes": 695
+    },
+    {
+      "slug": "united-states-texas",
+      "label": "United States — Texas",
+      "count": 2,
+      "path": "by-country/united-states-texas.json",
+      "bytes": 643
+    },
+    {
+      "slug": "united-states-virginia",
+      "label": "United States — Virginia",
+      "count": 2,
+      "path": "by-country/united-states-virginia.json",
+      "bytes": 641
+    },
+    {
+      "slug": "united-states-washington",
+      "label": "United States — Washington",
+      "count": 2,
+      "path": "by-country/united-states-washington.json",
+      "bytes": 676
+    },
+    {
+      "slug": "zambia",
+      "label": "Zambia",
+      "count": 2,
+      "path": "by-country/zambia.json",
+      "bytes": 605
+    },
+    {
+      "slug": "africa",
+      "label": "Africa",
+      "count": 1,
+      "path": "by-country/africa.json",
+      "bytes": 625
+    },
+    {
+      "slug": "angola",
+      "label": "Angola",
+      "count": 1,
+      "path": "by-country/angola.json",
+      "bytes": 312
+    },
+    {
+      "slug": "anguilla",
+      "label": "Anguilla",
+      "count": 1,
+      "path": "by-country/anguilla.json",
+      "bytes": 309
+    },
+    {
+      "slug": "antigua-barbuda",
+      "label": "Antigua & Barbuda",
+      "count": 1,
+      "path": "by-country/antigua-barbuda.json",
+      "bytes": 320
+    },
+    {
+      "slug": "arctic",
+      "label": "Arctic",
+      "count": 1,
+      "path": "by-country/arctic.json",
+      "bytes": 590
+    },
+    {
+      "slug": "argentina-autonomous-city-of-buenos-aires",
+      "label": "Argentina — Autonomous City of Buenos Aires",
+      "count": 1,
+      "path": "by-country/argentina-autonomous-city-of-buenos-aires.json",
+      "bytes": 460
+    },
+    {
+      "slug": "austria-vienna",
+      "label": "Austria — Vienna",
+      "count": 1,
+      "path": "by-country/austria-vienna.json",
+      "bytes": 374
+    },
+    {
+      "slug": "azerbaijan",
+      "label": "Azerbaijan",
+      "count": 1,
+      "path": "by-country/azerbaijan.json",
+      "bytes": 318
+    },
+    {
+      "slug": "bangladesh",
+      "label": "Bangladesh",
+      "count": 1,
+      "path": "by-country/bangladesh.json",
+      "bytes": 297
+    },
+    {
+      "slug": "barbados",
+      "label": "Barbados",
+      "count": 1,
+      "path": "by-country/barbados.json",
+      "bytes": 314
+    },
+    {
+      "slug": "bhutan",
+      "label": "Bhutan",
+      "count": 1,
+      "path": "by-country/bhutan.json",
+      "bytes": 283
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "label": "Bosnia and Herzegovina",
+      "count": 1,
+      "path": "by-country/bosnia-and-herzegovina.json",
+      "bytes": 356
+    },
+    {
+      "slug": "brazil-s-o-paulo",
+      "label": "Brazil — São Paulo",
+      "count": 1,
+      "path": "by-country/brazil-s-o-paulo.json",
+      "bytes": 435
+    },
+    {
+      "slug": "c-te-d-ivoire",
+      "label": "Côte d’Ivoire",
+      "count": 1,
+      "path": "by-country/c-te-d-ivoire.json",
+      "bytes": 341
+    },
+    {
+      "slug": "cameroon",
+      "label": "Cameroon",
+      "count": 1,
+      "path": "by-country/cameroon.json",
+      "bytes": 319
+    },
+    {
+      "slug": "canada-global",
+      "label": "Canada / Global",
+      "count": 1,
+      "path": "by-country/canada-global.json",
+      "bytes": 667
+    },
+    {
+      "slug": "egypt",
+      "label": "Egypt",
+      "count": 1,
+      "path": "by-country/egypt.json",
+      "bytes": 295
+    },
+    {
+      "slug": "el-salvador",
+      "label": "El Salvador",
+      "count": 1,
+      "path": "by-country/el-salvador.json",
+      "bytes": 307
+    },
+    {
+      "slug": "ethiopia",
+      "label": "Ethiopia",
+      "count": 1,
+      "path": "by-country/ethiopia.json",
+      "bytes": 310
+    },
+    {
+      "slug": "faroe-islands",
+      "label": "Faroe Islands",
+      "count": 1,
+      "path": "by-country/faroe-islands.json",
+      "bytes": 430
+    },
+    {
+      "slug": "fiji",
+      "label": "Fiji",
+      "count": 1,
+      "path": "by-country/fiji.json",
+      "bytes": 282
+    },
+    {
+      "slug": "gambia",
+      "label": "Gambia",
+      "count": 1,
+      "path": "by-country/gambia.json",
+      "bytes": 300
+    },
+    {
+      "slug": "guatemala",
+      "label": "Guatemala",
+      "count": 1,
+      "path": "by-country/guatemala.json",
+      "bytes": 300
+    },
+    {
+      "slug": "guyana",
+      "label": "Guyana",
+      "count": 1,
+      "path": "by-country/guyana.json",
+      "bytes": 281
+    },
+    {
+      "slug": "honduras",
+      "label": "Honduras",
+      "count": 1,
+      "path": "by-country/honduras.json",
+      "bytes": 298
+    },
+    {
+      "slug": "hong-kong",
+      "label": "Hong Kong",
+      "count": 1,
+      "path": "by-country/hong-kong.json",
+      "bytes": 514
+    },
+    {
+      "slug": "japan-global",
+      "label": "Japan / Global",
+      "count": 1,
+      "path": "by-country/japan-global.json",
+      "bytes": 630
+    },
+    {
+      "slug": "jordan",
+      "label": "Jordan",
+      "count": 1,
+      "path": "by-country/jordan.json",
+      "bytes": 278
+    },
+    {
+      "slug": "kazakhstan",
+      "label": "Kazakhstan",
+      "count": 1,
+      "path": "by-country/kazakhstan.json",
+      "bytes": 314
+    },
+    {
+      "slug": "kuwait",
+      "label": "Kuwait",
+      "count": 1,
+      "path": "by-country/kuwait.json",
+      "bytes": 309
+    },
+    {
+      "slug": "kyrgyzstan",
+      "label": "Kyrgyzstan",
+      "count": 1,
+      "path": "by-country/kyrgyzstan.json",
+      "bytes": 318
+    },
+    {
+      "slug": "madagascar",
+      "label": "Madagascar",
+      "count": 1,
+      "path": "by-country/madagascar.json",
+      "bytes": 317
+    },
+    {
+      "slug": "marshall-islands",
+      "label": "Marshall Islands",
+      "count": 1,
+      "path": "by-country/marshall-islands.json",
+      "bytes": 353
+    },
+    {
+      "slug": "mexico-mexico-city",
+      "label": "Mexico — Mexico City",
+      "count": 1,
+      "path": "by-country/mexico-mexico-city.json",
+      "bytes": 426
+    },
+    {
+      "slug": "mongolia",
+      "label": "Mongolia",
+      "count": 1,
+      "path": "by-country/mongolia.json",
+      "bytes": 307
+    },
+    {
+      "slug": "montserrat",
+      "label": "Montserrat",
+      "count": 1,
+      "path": "by-country/montserrat.json",
+      "bytes": 318
+    },
+    {
+      "slug": "morocco",
+      "label": "Morocco",
+      "count": 1,
+      "path": "by-country/morocco.json",
+      "bytes": 309
+    },
+    {
+      "slug": "multiple-50",
+      "label": "Multiple (50)",
+      "count": 1,
+      "path": "by-country/multiple-50.json",
+      "bytes": 345
+    },
+    {
+      "slug": "nato",
+      "label": "NATO",
+      "count": 1,
+      "path": "by-country/nato.json",
+      "bytes": 580
+    },
+    {
+      "slug": "nepal",
+      "label": "Nepal",
+      "count": 1,
+      "path": "by-country/nepal.json",
+      "bytes": 285
+    },
+    {
+      "slug": "nicaragua",
+      "label": "Nicaragua",
+      "count": 1,
+      "path": "by-country/nicaragua.json",
+      "bytes": 308
+    },
+    {
+      "slug": "northern-hemisphere",
+      "label": "Northern Hemisphere",
+      "count": 1,
+      "path": "by-country/northern-hemisphere.json",
+      "bytes": 618
+    },
+    {
+      "slug": "palau",
+      "label": "Palau",
+      "count": 1,
+      "path": "by-country/palau.json",
+      "bytes": 303
+    },
+    {
+      "slug": "paraguay",
+      "label": "Paraguay",
+      "count": 1,
+      "path": "by-country/paraguay.json",
+      "bytes": 328
+    },
+    {
+      "slug": "puerto-rico",
+      "label": "Puerto Rico",
+      "count": 1,
+      "path": "by-country/puerto-rico.json",
+      "bytes": 356
+    },
+    {
+      "slug": "senegal",
+      "label": "Senegal",
+      "count": 1,
+      "path": "by-country/senegal.json",
+      "bytes": 305
+    },
+    {
+      "slug": "sierra-leone",
+      "label": "Sierra Leone",
+      "count": 1,
+      "path": "by-country/sierra-leone.json",
+      "bytes": 337
+    },
+    {
+      "slug": "spain-catalonia",
+      "label": "Spain — Catalonia",
+      "count": 1,
+      "path": "by-country/spain-catalonia.json",
+      "bytes": 407
+    },
+    {
+      "slug": "st-vincent-grenadines",
+      "label": "St. Vincent & Grenadines",
+      "count": 1,
+      "path": "by-country/st-vincent-grenadines.json",
+      "bytes": 367
+    },
+    {
+      "slug": "trinidad-and-tobago",
+      "label": "Trinidad and Tobago",
+      "count": 1,
+      "path": "by-country/trinidad-and-tobago.json",
+      "bytes": 337
+    },
+    {
+      "slug": "trinidad-tobago",
+      "label": "Trinidad & Tobago",
+      "count": 1,
+      "path": "by-country/trinidad-tobago.json",
+      "bytes": 362
+    },
+    {
+      "slug": "tunisia",
+      "label": "Tunisia",
+      "count": 1,
+      "path": "by-country/tunisia.json",
+      "bytes": 278
+    },
+    {
+      "slug": "turks-caicos-islands",
+      "label": "Turks & Caicos Islands",
+      "count": 1,
+      "path": "by-country/turks-caicos-islands.json",
+      "bytes": 373
+    },
+    {
+      "slug": "ukraine-and-countries-hosting-ukrainians",
+      "label": "Ukraine and countries hosting Ukrainians",
+      "count": 1,
+      "path": "by-country/ukraine-and-countries-hosting-ukrainians.json",
+      "bytes": 638
+    },
+    {
+      "slug": "united-states-alabama",
+      "label": "United States — Alabama",
+      "count": 1,
+      "path": "by-country/united-states-alabama.json",
+      "bytes": 390
+    },
+    {
+      "slug": "united-states-alaska",
+      "label": "United States — Alaska",
+      "count": 1,
+      "path": "by-country/united-states-alaska.json",
+      "bytes": 377
+    },
+    {
+      "slug": "united-states-arizona",
+      "label": "United States — Arizona",
+      "count": 1,
+      "path": "by-country/united-states-arizona.json",
+      "bytes": 381
+    },
+    {
+      "slug": "united-states-arkansas",
+      "label": "United States — Arkansas",
+      "count": 1,
+      "path": "by-country/united-states-arkansas.json",
+      "bytes": 404
+    },
+    {
+      "slug": "united-states-connecticut",
+      "label": "United States — Connecticut",
+      "count": 1,
+      "path": "by-country/united-states-connecticut.json",
+      "bytes": 471
+    },
+    {
+      "slug": "united-states-georgia",
+      "label": "United States — Georgia",
+      "count": 1,
+      "path": "by-country/united-states-georgia.json",
+      "bytes": 378
+    },
+    {
+      "slug": "united-states-hawaii",
+      "label": "United States — Hawaii",
+      "count": 1,
+      "path": "by-country/united-states-hawaii.json",
+      "bytes": 350
+    },
+    {
+      "slug": "united-states-idaho",
+      "label": "United States — Idaho",
+      "count": 1,
+      "path": "by-country/united-states-idaho.json",
+      "bytes": 351
+    },
+    {
+      "slug": "united-states-indiana",
+      "label": "United States — Indiana",
+      "count": 1,
+      "path": "by-country/united-states-indiana.json",
+      "bytes": 367
+    },
+    {
+      "slug": "united-states-iowa",
+      "label": "United States — Iowa",
+      "count": 1,
+      "path": "by-country/united-states-iowa.json",
+      "bytes": 361
+    },
+    {
+      "slug": "united-states-kansas",
+      "label": "United States — Kansas",
+      "count": 1,
+      "path": "by-country/united-states-kansas.json",
+      "bytes": 372
+    },
+    {
+      "slug": "united-states-kentucky",
+      "label": "United States — Kentucky",
+      "count": 1,
+      "path": "by-country/united-states-kentucky.json",
+      "bytes": 426
+    },
+    {
+      "slug": "united-states-louisiana",
+      "label": "United States — Louisiana",
+      "count": 1,
+      "path": "by-country/united-states-louisiana.json",
+      "bytes": 395
+    },
+    {
+      "slug": "united-states-maryland",
+      "label": "United States — Maryland",
+      "count": 1,
+      "path": "by-country/united-states-maryland.json",
+      "bytes": 405
+    },
+    {
+      "slug": "united-states-michigan",
+      "label": "United States — Michigan",
+      "count": 1,
+      "path": "by-country/united-states-michigan.json",
+      "bytes": 397
+    },
+    {
+      "slug": "united-states-minnesota",
+      "label": "United States — Minnesota",
+      "count": 1,
+      "path": "by-country/united-states-minnesota.json",
+      "bytes": 374
+    },
+    {
+      "slug": "united-states-mississippi",
+      "label": "United States — Mississippi",
+      "count": 1,
+      "path": "by-country/united-states-mississippi.json",
+      "bytes": 394
+    },
+    {
+      "slug": "united-states-missouri",
+      "label": "United States — Missouri",
+      "count": 1,
+      "path": "by-country/united-states-missouri.json",
+      "bytes": 392
+    },
+    {
+      "slug": "united-states-montana",
+      "label": "United States — Montana",
+      "count": 1,
+      "path": "by-country/united-states-montana.json",
+      "bytes": 361
+    },
+    {
+      "slug": "united-states-nevada",
+      "label": "United States — Nevada",
+      "count": 1,
+      "path": "by-country/united-states-nevada.json",
+      "bytes": 372
+    },
+    {
+      "slug": "united-states-new-hampshire",
+      "label": "United States — New Hampshire",
+      "count": 1,
+      "path": "by-country/united-states-new-hampshire.json",
+      "bytes": 404
+    },
+    {
+      "slug": "united-states-new-mexico",
+      "label": "United States — New Mexico",
+      "count": 1,
+      "path": "by-country/united-states-new-mexico.json",
+      "bytes": 382
+    },
+    {
+      "slug": "united-states-north-carolina",
+      "label": "United States — North Carolina",
+      "count": 1,
+      "path": "by-country/united-states-north-carolina.json",
+      "bytes": 432
+    },
+    {
+      "slug": "united-states-oklahoma",
+      "label": "United States — Oklahoma",
+      "count": 1,
+      "path": "by-country/united-states-oklahoma.json",
+      "bytes": 376
+    },
+    {
+      "slug": "united-states-oregon",
+      "label": "United States — Oregon",
+      "count": 1,
+      "path": "by-country/united-states-oregon.json",
+      "bytes": 482
+    },
+    {
+      "slug": "united-states-rhode-island",
+      "label": "United States — Rhode Island",
+      "count": 1,
+      "path": "by-country/united-states-rhode-island.json",
+      "bytes": 403
+    },
+    {
+      "slug": "united-states-south-dakota",
+      "label": "United States — South Dakota",
+      "count": 1,
+      "path": "by-country/united-states-south-dakota.json",
+      "bytes": 400
+    },
+    {
+      "slug": "united-states-tennessee",
+      "label": "United States — Tennessee",
+      "count": 1,
+      "path": "by-country/united-states-tennessee.json",
+      "bytes": 373
+    },
+    {
+      "slug": "united-states-utah",
+      "label": "United States — Utah",
+      "count": 1,
+      "path": "by-country/united-states-utah.json",
+      "bytes": 381
+    },
+    {
+      "slug": "united-states-verify-geographic-coverage",
+      "label": "United States; verify geographic coverage",
+      "count": 1,
+      "path": "by-country/united-states-verify-geographic-coverage.json",
+      "bytes": 889
+    },
+    {
+      "slug": "united-states-vermont",
+      "label": "United States — Vermont",
+      "count": 1,
+      "path": "by-country/united-states-vermont.json",
+      "bytes": 379
+    },
+    {
+      "slug": "united-states-west-virginia",
+      "label": "United States — West Virginia",
+      "count": 1,
+      "path": "by-country/united-states-west-virginia.json",
+      "bytes": 416
+    },
+    {
+      "slug": "united-states-wisconsin",
+      "label": "United States — Wisconsin",
+      "count": 1,
+      "path": "by-country/united-states-wisconsin.json",
+      "bytes": 385
+    },
+    {
+      "slug": "united-states-wyoming",
+      "label": "United States — Wyoming",
+      "count": 1,
+      "path": "by-country/united-states-wyoming.json",
+      "bytes": 385
+    },
+    {
+      "slug": "uzbekistan",
+      "label": "Uzbekistan",
+      "count": 1,
+      "path": "by-country/uzbekistan.json",
+      "bytes": 336
+    },
+    {
+      "slug": "western-and-central-pacific",
+      "label": "Western and Central Pacific",
+      "count": 1,
+      "path": "by-country/western-and-central-pacific.json",
+      "bytes": 688
+    },
+    {
+      "slug": "zimbabwe",
+      "label": "Zimbabwe",
+      "count": 1,
+      "path": "by-country/zimbabwe.json",
+      "bytes": 318
+    }
+  ]
+}

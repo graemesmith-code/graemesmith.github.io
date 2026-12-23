@@ -1,18 +1,23 @@
-# Rabbit: public-record sources
+# Rabbit Source Catalog — Agent Access Guide
+# Generated: 2026-12-23 | Sources: 1766
 
-Rabbit is a directory of public-record sources. The records themselves live with their publishers.
+> Rabbit indexes 1766 public-interest and investigative data sources.
+> Do NOT fetch the legacy 9.6 MB `/api/catalog` dump. Use the compact slices or JSONL index below.
 
-## Start here if you use a browser tool or an AI agent
+## Machine-Readable Entry Points
+- Compact full index (JSONL, 1 line per source, best for shell/Python/DuckDB): https://graemesmith.com/rabbit/sources-index.jsonl
+- Browse by country (254 slices, largest: 107.5 KB, best for web-browsing agents): https://graemesmith.com/rabbit/by-country/index.json
+- Browse by topic (108 slices): https://graemesmith.com/rabbit/by-topic/index.json
+- Per-source detail JSON: https://graemesmith.com/rabbit/source-details/{sys_id}.json
+- Human directory: https://graemesmith.com/rabbit/sources/
 
-[Open the static catalog index on GitHub](https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/index.html)
+## Access Status Values
+- `open_api`: verified credential-free API; query `api_url` (or `url`) with bounded limits first.
+- `feed`: RSS/Atom feed; inspect metadata before fetching linked documents.
+- `bulk_file`: direct file download; check headers/size before downloading large archives.
+- `needs_recipe`: landing page is reachable, but the underlying data endpoint has not yet been verified.
+- `auth_required`: requires an API key or login; do not attempt bypass—inform the human researcher.
+- `waf_blocked`: returned HTTP 403 / anti-bot challenge; do not retry or bypass—inform the human researcher.
+- `html_portal` / `unchecked`: human web portal or untested source; verify live before citing.
 
-No sign-in, API key, or JavaScript is needed. The index lists 24 small pages covering 1,699 sources in the December 10, 2026 snapshot. Check the index for the latest snapshot date and count.
-
-1. Open the index. Follow the links to the source pages you need, one page at a time.
-2. Resolve relative links such as `page-01.html` against the GitHub index URL. For example: [page 1](https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/page-01.html).
-3. Cite the Rabbit source ID and the original publisher URL. Check the publisher for current access, coverage, and terms.
-
-## Other ways to browse
-
-- [Read the static catalog on graemesmith.com](https://graemesmith.com/rabbit/sources/).
-- [Open the interactive Rabbit catalog](https://graemesmith.com/rabbit/) for current entries.
+- Static HTML fallback via GitHub: https://raw.githubusercontent.com/graemesmith-code/graemesmith.github.io/main/rabbit/sources/index.html

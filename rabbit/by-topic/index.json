@@ -1,0 +1,761 @@
+{
+  "count": 108,
+  "slices": [
+    {
+      "slug": "corporate-ownership-financial-records",
+      "label": "Corporate, ownership & financial records",
+      "count": 228,
+      "path": "by-topic/corporate-ownership-financial-records.json",
+      "bytes": 74980
+    },
+    {
+      "slug": "procurement-contracts-public-spending",
+      "label": "Procurement, contracts & public spending",
+      "count": 156,
+      "path": "by-topic/procurement-contracts-public-spending.json",
+      "bytes": 39715
+    },
+    {
+      "slug": "geospatial-environment-extractives",
+      "label": "Geospatial, environment & extractives",
+      "count": 139,
+      "path": "by-topic/geospatial-environment-extractives.json",
+      "bytes": 56072
+    },
+    {
+      "slug": "trade-transport-supply-chains",
+      "label": "Trade, transport & supply chains",
+      "count": 120,
+      "path": "by-topic/trade-transport-supply-chains.json",
+      "bytes": 37730
+    },
+    {
+      "slug": "sanctions-regulation-enforcement",
+      "label": "Sanctions, regulation & enforcement",
+      "count": 100,
+      "path": "by-topic/sanctions-regulation-enforcement.json",
+      "bytes": 33141
+    },
+    {
+      "slug": "multiple-record-families",
+      "label": "Multiple record families",
+      "count": 96,
+      "path": "by-topic/multiple-record-families.json",
+      "bytes": 31092
+    },
+    {
+      "slug": "other-unresolved",
+      "label": "Other / unresolved",
+      "count": 86,
+      "path": "by-topic/other-unresolved.json",
+      "bytes": 30223
+    },
+    {
+      "slug": "technology-infrastructure-intellectual-property",
+      "label": "Technology, infrastructure & intellectual property",
+      "count": 83,
+      "path": "by-topic/technology-infrastructure-intellectual-property.json",
+      "bytes": 26225
+    },
+    {
+      "slug": "military-and-national-security",
+      "label": "Military and national security",
+      "count": 65,
+      "path": "by-topic/military-and-national-security.json",
+      "bytes": 34526
+    },
+    {
+      "slug": "politics-law-archives",
+      "label": "Politics, law & archives",
+      "count": 59,
+      "path": "by-topic/politics-law-archives.json",
+      "bytes": 22708
+    },
+    {
+      "slug": "enforcement-debarment-discipline",
+      "label": "Enforcement, debarment & discipline",
+      "count": 53,
+      "path": "by-topic/enforcement-debarment-discipline.json",
+      "bytes": 15916
+    },
+    {
+      "slug": "freedom-of-information-releases-archives",
+      "label": "Freedom-of-information releases & archives",
+      "count": 52,
+      "path": "by-topic/freedom-of-information-releases-archives.json",
+      "bytes": 12887
+    },
+    {
+      "slug": "procurement-spending-aid",
+      "label": "Procurement, spending & aid",
+      "count": 37,
+      "path": "by-topic/procurement-spending-aid.json",
+      "bytes": 14222
+    },
+    {
+      "slug": "migration-border-enforcement",
+      "label": "Migration & border enforcement",
+      "count": 33,
+      "path": "by-topic/migration-border-enforcement.json",
+      "bytes": 10178
+    },
+    {
+      "slug": "platform-advertising-digital-transparency",
+      "label": "Platform, advertising & digital transparency",
+      "count": 33,
+      "path": "by-topic/platform-advertising-digital-transparency.json",
+      "bytes": 10952
+    },
+    {
+      "slug": "policing-prosecution-incarceration",
+      "label": "Policing, prosecution & incarceration",
+      "count": 32,
+      "path": "by-topic/policing-prosecution-incarceration.json",
+      "bytes": 10914
+    },
+    {
+      "slug": "interests-assets-gifts-official-access",
+      "label": "Interests, assets, gifts & official access",
+      "count": 30,
+      "path": "by-topic/interests-assets-gifts-official-access.json",
+      "bytes": 10381
+    },
+    {
+      "slug": "social-services-institutional-care",
+      "label": "Social services & institutional care",
+      "count": 29,
+      "path": "by-topic/social-services-institutional-care.json",
+      "bytes": 9688
+    },
+    {
+      "slug": "local-government-municipal-services",
+      "label": "Local government & municipal services",
+      "count": 28,
+      "path": "by-topic/local-government-municipal-services.json",
+      "bytes": 9824
+    },
+    {
+      "slug": "health-care-delivery-facilities-ownership",
+      "label": "Health-care delivery, facilities & ownership",
+      "count": 27,
+      "path": "by-topic/health-care-delivery-facilities-ownership.json",
+      "bytes": 10088
+    },
+    {
+      "slug": "securities-funds-financial-regulation",
+      "label": "Securities, funds & financial regulation",
+      "count": 27,
+      "path": "by-topic/securities-funds-financial-regulation.json",
+      "bytes": 8217
+    },
+    {
+      "slug": "charities-foundations-philanthropy",
+      "label": "Charities, foundations & philanthropy",
+      "count": 25,
+      "path": "by-topic/charities-foundations-philanthropy.json",
+      "bytes": 7004
+    },
+    {
+      "slug": "licences-concessions-regulated-activities",
+      "label": "Licences, concessions & regulated activities",
+      "count": 24,
+      "path": "by-topic/licences-concessions-regulated-activities.json",
+      "bytes": 8267
+    },
+    {
+      "slug": "finance-and-corporate-records",
+      "label": "Finance and corporate records",
+      "count": 23,
+      "path": "by-topic/finance-and-corporate-records.json",
+      "bytes": 12686
+    },
+    {
+      "slug": "conflict-disasters-humanitarian",
+      "label": "Conflict, disasters & humanitarian",
+      "count": 17,
+      "path": "by-topic/conflict-disasters-humanitarian.json",
+      "bytes": 7945
+    },
+    {
+      "slug": "population-inequality-public-services",
+      "label": "Population, inequality & public services",
+      "count": 17,
+      "path": "by-topic/population-inequality-public-services.json",
+      "bytes": 6968
+    },
+    {
+      "slug": "research-media-knowledge",
+      "label": "Research, media & knowledge",
+      "count": 16,
+      "path": "by-topic/research-media-knowledge.json",
+      "bytes": 4929
+    },
+    {
+      "slug": "subsidies-state-aid-grants",
+      "label": "Subsidies, state aid & grants",
+      "count": 15,
+      "path": "by-topic/subsidies-state-aid-grants.json",
+      "bytes": 4034
+    },
+    {
+      "slug": "tax-offshore-leaks",
+      "label": "Tax, offshore & leaks",
+      "count": 13,
+      "path": "by-topic/tax-offshore-leaks.json",
+      "bytes": 5125
+    },
+    {
+      "slug": "maps-environment",
+      "label": "Maps & environment",
+      "count": 9,
+      "path": "by-topic/maps-environment.json",
+      "bytes": 4870
+    },
+    {
+      "slug": "labour-and-workforce",
+      "label": "Labour and workforce",
+      "count": 7,
+      "path": "by-topic/labour-and-workforce.json",
+      "bytes": 3813
+    },
+    {
+      "slug": "land-titles-deeds-ownership",
+      "label": "Land titles, deeds & ownership",
+      "count": 7,
+      "path": "by-topic/land-titles-deeds-ownership.json",
+      "bytes": 2239
+    },
+    {
+      "slug": "earth-observation-geospatial",
+      "label": "Earth observation & geospatial",
+      "count": 4,
+      "path": "by-topic/earth-observation-geospatial.json",
+      "bytes": 2217
+    },
+    {
+      "slug": "environment-natural-resources",
+      "label": "Environment & natural resources",
+      "count": 4,
+      "path": "by-topic/environment-natural-resources.json",
+      "bytes": 2265
+    },
+    {
+      "slug": "uncategorized",
+      "label": "Uncategorized",
+      "count": 4,
+      "path": "by-topic/uncategorized.json",
+      "bytes": 2194
+    },
+    {
+      "slug": "energy-infrastructure",
+      "label": "Energy & infrastructure",
+      "count": 2,
+      "path": "by-topic/energy-infrastructure.json",
+      "bytes": 1111
+    },
+    {
+      "slug": "export-controls",
+      "label": "Export controls",
+      "count": 2,
+      "path": "by-topic/export-controls.json",
+      "bytes": 1090
+    },
+    {
+      "slug": "foreign-influence-disclosures",
+      "label": "Foreign influence disclosures",
+      "count": 2,
+      "path": "by-topic/foreign-influence-disclosures.json",
+      "bytes": 1123
+    },
+    {
+      "slug": "geospatial-environment",
+      "label": "Geospatial & environment",
+      "count": 2,
+      "path": "by-topic/geospatial-environment.json",
+      "bytes": 1233
+    },
+    {
+      "slug": "government-spending-procurement",
+      "label": "Government spending & procurement",
+      "count": 2,
+      "path": "by-topic/government-spending-procurement.json",
+      "bytes": 1197
+    },
+    {
+      "slug": "municipal-service-requests",
+      "label": "Municipal service requests",
+      "count": 2,
+      "path": "by-topic/municipal-service-requests.json",
+      "bytes": 1104
+    },
+    {
+      "slug": "agrarian-land-tenure",
+      "label": "Agrarian land tenure",
+      "count": 1,
+      "path": "by-topic/agrarian-land-tenure.json",
+      "bytes": 557
+    },
+    {
+      "slug": "agricultural-subsidies",
+      "label": "Agricultural subsidies",
+      "count": 1,
+      "path": "by-topic/agricultural-subsidies.json",
+      "bytes": 594
+    },
+    {
+      "slug": "asylum-adjudication",
+      "label": "Asylum adjudication",
+      "count": 1,
+      "path": "by-topic/asylum-adjudication.json",
+      "bytes": 596
+    },
+    {
+      "slug": "buildings-and-geospatial-data",
+      "label": "Buildings and geospatial data",
+      "count": 1,
+      "path": "by-topic/buildings-and-geospatial-data.json",
+      "bytes": 599
+    },
+    {
+      "slug": "central-bank-statistics",
+      "label": "Central bank statistics",
+      "count": 1,
+      "path": "by-topic/central-bank-statistics.json",
+      "bytes": 577
+    },
+    {
+      "slug": "civil-aviation-safety",
+      "label": "Civil aviation safety",
+      "count": 1,
+      "path": "by-topic/civil-aviation-safety.json",
+      "bytes": 611
+    },
+    {
+      "slug": "conflict-impacts-and-displacement",
+      "label": "Conflict impacts and displacement",
+      "count": 1,
+      "path": "by-topic/conflict-impacts-and-displacement.json",
+      "bytes": 682
+    },
+    {
+      "slug": "conflict-security-humanitarian-incidents",
+      "label": "Conflict, security & humanitarian incidents",
+      "count": 1,
+      "path": "by-topic/conflict-security-humanitarian-incidents.json",
+      "bytes": 666
+    },
+    {
+      "slug": "declassified-north-atlantic-council-records",
+      "label": "Declassified North Atlantic Council records",
+      "count": 1,
+      "path": "by-topic/declassified-north-atlantic-council-records.json",
+      "bytes": 658
+    },
+    {
+      "slug": "development-finance-and-safeguards",
+      "label": "Development finance and safeguards",
+      "count": 1,
+      "path": "by-topic/development-finance-and-safeguards.json",
+      "bytes": 672
+    },
+    {
+      "slug": "diplomacy",
+      "label": "Diplomacy",
+      "count": 1,
+      "path": "by-topic/diplomacy.json",
+      "bytes": 517
+    },
+    {
+      "slug": "diplomacy-and-multilateral-proceedings",
+      "label": "Diplomacy and multilateral proceedings",
+      "count": 1,
+      "path": "by-topic/diplomacy-and-multilateral-proceedings.json",
+      "bytes": 589
+    },
+    {
+      "slug": "displacement-and-migration",
+      "label": "Displacement and migration",
+      "count": 1,
+      "path": "by-topic/displacement-and-migration.json",
+      "bytes": 610
+    },
+    {
+      "slug": "earth-observation-and-coastal-change",
+      "label": "Earth observation and coastal change",
+      "count": 1,
+      "path": "by-topic/earth-observation-and-coastal-change.json",
+      "bytes": 685
+    },
+    {
+      "slug": "earth-observation-and-environment",
+      "label": "Earth observation and environment",
+      "count": 1,
+      "path": "by-topic/earth-observation-and-environment.json",
+      "bytes": 695
+    },
+    {
+      "slug": "earth-observation-and-ground-movement",
+      "label": "Earth observation and ground movement",
+      "count": 1,
+      "path": "by-topic/earth-observation-and-ground-movement.json",
+      "bytes": 692
+    },
+    {
+      "slug": "earth-observation-and-surface-water",
+      "label": "Earth observation and surface water",
+      "count": 1,
+      "path": "by-topic/earth-observation-and-surface-water.json",
+      "bytes": 695
+    },
+    {
+      "slug": "employment-and-skills",
+      "label": "Employment and skills",
+      "count": 1,
+      "path": "by-topic/employment-and-skills.json",
+      "bytes": 656
+    },
+    {
+      "slug": "environmental-enforcement",
+      "label": "Environmental enforcement",
+      "count": 1,
+      "path": "by-topic/environmental-enforcement.json",
+      "bytes": 619
+    },
+    {
+      "slug": "export-finance-and-guarantees",
+      "label": "Export finance and guarantees",
+      "count": 1,
+      "path": "by-topic/export-finance-and-guarantees.json",
+      "bytes": 697
+    },
+    {
+      "slug": "export-oversight",
+      "label": "Export oversight",
+      "count": 1,
+      "path": "by-topic/export-oversight.json",
+      "bytes": 631
+    },
+    {
+      "slug": "extractive-industries-and-licensing",
+      "label": "Extractive industries and licensing",
+      "count": 1,
+      "path": "by-topic/extractive-industries-and-licensing.json",
+      "bytes": 628
+    },
+    {
+      "slug": "flooding-and-earth-observation",
+      "label": "Flooding and Earth observation",
+      "count": 1,
+      "path": "by-topic/flooding-and-earth-observation.json",
+      "bytes": 624
+    },
+    {
+      "slug": "foreign-influence-and-lobbying",
+      "label": "Foreign influence and lobbying",
+      "count": 1,
+      "path": "by-topic/foreign-influence-and-lobbying.json",
+      "bytes": 622
+    },
+    {
+      "slug": "foreign-influence-disclosure",
+      "label": "Foreign influence disclosure",
+      "count": 1,
+      "path": "by-topic/foreign-influence-disclosure.json",
+      "bytes": 720
+    },
+    {
+      "slug": "foreign-investment-regulation",
+      "label": "Foreign investment regulation",
+      "count": 1,
+      "path": "by-topic/foreign-investment-regulation.json",
+      "bytes": 673
+    },
+    {
+      "slug": "freedom-of-information",
+      "label": "Freedom of information",
+      "count": 1,
+      "path": "by-topic/freedom-of-information.json",
+      "bytes": 579
+    },
+    {
+      "slug": "glacier-observations",
+      "label": "Glacier observations",
+      "count": 1,
+      "path": "by-topic/glacier-observations.json",
+      "bytes": 551
+    },
+    {
+      "slug": "government-audit",
+      "label": "Government audit",
+      "count": 1,
+      "path": "by-topic/government-audit.json",
+      "bytes": 563
+    },
+    {
+      "slug": "historical-commercial-shipping-aggregates",
+      "label": "Historical commercial shipping aggregates",
+      "count": 1,
+      "path": "by-topic/historical-commercial-shipping-aggregates.json",
+      "bytes": 660
+    },
+    {
+      "slug": "historical-drought-and-vegetation-stress",
+      "label": "Historical drought and vegetation stress",
+      "count": 1,
+      "path": "by-topic/historical-drought-and-vegetation-stress.json",
+      "bytes": 710
+    },
+    {
+      "slug": "historical-pipeline-incident-reporting",
+      "label": "Historical pipeline incident reporting",
+      "count": 1,
+      "path": "by-topic/historical-pipeline-incident-reporting.json",
+      "bytes": 675
+    },
+    {
+      "slug": "humanitarian-aid-development",
+      "label": "Humanitarian aid & development",
+      "count": 1,
+      "path": "by-topic/humanitarian-aid-development.json",
+      "bytes": 623
+    },
+    {
+      "slug": "hydrology-and-flood-monitoring",
+      "label": "Hydrology and flood monitoring",
+      "count": 1,
+      "path": "by-topic/hydrology-and-flood-monitoring.json",
+      "bytes": 650
+    },
+    {
+      "slug": "independent-government-performance-audits",
+      "label": "Independent government performance audits",
+      "count": 1,
+      "path": "by-topic/independent-government-performance-audits.json",
+      "bytes": 655
+    },
+    {
+      "slug": "industrial-pollution-and-environmental-health",
+      "label": "Industrial pollution and environmental health",
+      "count": 1,
+      "path": "by-topic/industrial-pollution-and-environmental-health.json",
+      "bytes": 690
+    },
+    {
+      "slug": "industrial-subsidies",
+      "label": "Industrial subsidies",
+      "count": 1,
+      "path": "by-topic/industrial-subsidies.json",
+      "bytes": 568
+    },
+    {
+      "slug": "international-affairs-diplomacy",
+      "label": "International affairs & diplomacy",
+      "count": 1,
+      "path": "by-topic/international-affairs-diplomacy.json",
+      "bytes": 607
+    },
+    {
+      "slug": "labour-employment",
+      "label": "Labour & employment",
+      "count": 1,
+      "path": "by-topic/labour-employment.json",
+      "bytes": 602
+    },
+    {
+      "slug": "lobbying",
+      "label": "Lobbying",
+      "count": 1,
+      "path": "by-topic/lobbying.json",
+      "bytes": 506
+    },
+    {
+      "slug": "military-expenditure",
+      "label": "Military expenditure",
+      "count": 1,
+      "path": "by-topic/military-expenditure.json",
+      "bytes": 566
+    },
+    {
+      "slug": "military-personnel-oversight",
+      "label": "Military personnel oversight",
+      "count": 1,
+      "path": "by-topic/military-personnel-oversight.json",
+      "bytes": 688
+    },
+    {
+      "slug": "mine-clearance",
+      "label": "Mine clearance",
+      "count": 1,
+      "path": "by-topic/mine-clearance.json",
+      "bytes": 585
+    },
+    {
+      "slug": "mining-tenure",
+      "label": "Mining tenure",
+      "count": 1,
+      "path": "by-topic/mining-tenure.json",
+      "bytes": 577
+    },
+    {
+      "slug": "multilateral-diplomacy-and-voting",
+      "label": "Multilateral diplomacy and voting",
+      "count": 1,
+      "path": "by-topic/multilateral-diplomacy-and-voting.json",
+      "bytes": 644
+    },
+    {
+      "slug": "permafrost-and-earth-observation",
+      "label": "Permafrost and Earth observation",
+      "count": 1,
+      "path": "by-topic/permafrost-and-earth-observation.json",
+      "bytes": 644
+    },
+    {
+      "slug": "planning-and-development-applications",
+      "label": "Planning and development applications",
+      "count": 1,
+      "path": "by-topic/planning-and-development-applications.json",
+      "bytes": 655
+    },
+    {
+      "slug": "population-and-earth-observation",
+      "label": "Population and Earth observation",
+      "count": 1,
+      "path": "by-topic/population-and-earth-observation.json",
+      "bytes": 580
+    },
+    {
+      "slug": "procurement-appeals",
+      "label": "Procurement appeals",
+      "count": 1,
+      "path": "by-topic/procurement-appeals.json",
+      "bytes": 618
+    },
+    {
+      "slug": "procurement-sanctions",
+      "label": "Procurement sanctions",
+      "count": 1,
+      "path": "by-topic/procurement-sanctions.json",
+      "bytes": 587
+    },
+    {
+      "slug": "public-finance-and-contingent-liabilities",
+      "label": "Public finance and contingent liabilities",
+      "count": 1,
+      "path": "by-topic/public-finance-and-contingent-liabilities.json",
+      "bytes": 690
+    },
+    {
+      "slug": "public-investment",
+      "label": "Public investment",
+      "count": 1,
+      "path": "by-topic/public-investment.json",
+      "bytes": 571
+    },
+    {
+      "slug": "public-transit-safety-and-security",
+      "label": "Public-transit safety and security",
+      "count": 1,
+      "path": "by-topic/public-transit-safety-and-security.json",
+      "bytes": 671
+    },
+    {
+      "slug": "rail-safety",
+      "label": "Rail safety",
+      "count": 1,
+      "path": "by-topic/rail-safety.json",
+      "bytes": 575
+    },
+    {
+      "slug": "recreational-water-monitoring",
+      "label": "Recreational water monitoring",
+      "count": 1,
+      "path": "by-topic/recreational-water-monitoring.json",
+      "bytes": 606
+    },
+    {
+      "slug": "research-grants",
+      "label": "Research grants",
+      "count": 1,
+      "path": "by-topic/research-grants.json",
+      "bytes": 571
+    },
+    {
+      "slug": "security-assistance",
+      "label": "Security assistance",
+      "count": 1,
+      "path": "by-topic/security-assistance.json",
+      "bytes": 579
+    },
+    {
+      "slug": "surveillance-oversight-and-court-decisions",
+      "label": "Surveillance oversight and court decisions",
+      "count": 1,
+      "path": "by-topic/surveillance-oversight-and-court-decisions.json",
+      "bytes": 658
+    },
+    {
+      "slug": "trade-and-export-controls",
+      "label": "Trade and export controls",
+      "count": 1,
+      "path": "by-topic/trade-and-export-controls.json",
+      "bytes": 629
+    },
+    {
+      "slug": "trade-enforcement-and-sanctions",
+      "label": "Trade enforcement and sanctions",
+      "count": 1,
+      "path": "by-topic/trade-enforcement-and-sanctions.json",
+      "bytes": 760
+    },
+    {
+      "slug": "transport-infrastructure",
+      "label": "Transport & infrastructure",
+      "count": 1,
+      "path": "by-topic/transport-infrastructure.json",
+      "bytes": 594
+    },
+    {
+      "slug": "transport-investigation-and-safety-recommendations",
+      "label": "Transport investigation and safety recommendations",
+      "count": 1,
+      "path": "by-topic/transport-investigation-and-safety-recommendations.json",
+      "bytes": 677
+    },
+    {
+      "slug": "transport-safety",
+      "label": "Transport safety",
+      "count": 1,
+      "path": "by-topic/transport-safety.json",
+      "bytes": 564
+    },
+    {
+      "slug": "transport-safety-investigations",
+      "label": "Transport safety investigations",
+      "count": 1,
+      "path": "by-topic/transport-safety-investigations.json",
+      "bytes": 605
+    },
+    {
+      "slug": "un-special-procedures-communications",
+      "label": "UN Special Procedures communications",
+      "count": 1,
+      "path": "by-topic/un-special-procedures-communications.json",
+      "bytes": 636
+    },
+    {
+      "slug": "urban-geospatial-data",
+      "label": "Urban geospatial data",
+      "count": 1,
+      "path": "by-topic/urban-geospatial-data.json",
+      "bytes": 560
+    },
+    {
+      "slug": "war-damage-and-claims",
+      "label": "War damage and claims",
+      "count": 1,
+      "path": "by-topic/war-damage-and-claims.json",
+      "bytes": 568
+    }
+  ]
+}

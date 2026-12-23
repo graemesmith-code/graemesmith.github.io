@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-23T22:45:20.671968+00:00",
+  "raw_catalog_bytes": 9616716,
+  "system_count": 1766,
+  "access_point_count": 2740,
+  "orphan_access_points": 0,
+  "jsonl_bytes": 618201,
+  "compression_ratio": 15.56,
+  "distinct_api_urls": 247,
+  "country_slices": 254,
+  "largest_country_slice_bytes": 110074,
+  "topic_slices": 108,
+  "access_counts": {
+    "needs_recipe": 1168,
+    "unchecked": 194,
+    "html_portal": 165,
+    "open_api": 157,
+    "bulk_file": 48,
+    "auth_required": 14,
+    "feed": 11,
+    "waf_blocked": 9
+  },
+  "platform_counts": {
+    "html_portal": 964,
+    "rest": 478,
+    "bulk_download": 238,
+    "static_file": 37,
+    "ckan": 17,
+    "rss": 15,
+    "socrata": 15,
+    "sdmx": 2
+  }
+}
