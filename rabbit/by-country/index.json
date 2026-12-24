@@ -18,9 +18,9 @@
     {
       "slug": "united-states",
       "label": "United States",
-      "count": 140,
+      "count": 141,
       "path": "by-country/united-states.json",
-      "bytes": 53825
+      "bytes": 54423
     },
     {
       "slug": "canada",
@@ -74,9 +74,9 @@
     {
       "slug": "japan",
       "label": "Japan",
-      "count": 22,
+      "count": 23,
       "path": "by-country/japan.json",
-      "bytes": 7092
+      "bytes": 7578
     },
     {
       "slug": "netherlands",
@@ -91,6 +91,13 @@
       "count": 20,
       "path": "by-country/hong-kong-sar-china.json",
       "bytes": 6791
+    },
+    {
+      "slug": "international",
+      "label": "International",
+      "count": 20,
+      "path": "by-country/international.json",
+      "bytes": 10751
     },
     {
       "slug": "india",
@@ -112,13 +119,6 @@
       "count": 17,
       "path": "by-country/spain.json",
       "bytes": 5375
-    },
-    {
-      "slug": "international",
-      "label": "International",
-      "count": 16,
-      "path": "by-country/international.json",
-      "bytes": 8532
     },
     {
       "slug": "singapore",
@@ -177,6 +177,13 @@
       "bytes": 4973
     },
     {
+      "slug": "european-union",
+      "label": "European Union",
+      "count": 13,
+      "path": "by-country/european-union.json",
+      "bytes": 7201
+    },
+    {
       "slug": "global",
       "label": "Global",
       "count": 13,
@@ -210,13 +217,6 @@
       "count": 12,
       "path": "by-country/canada-british-columbia.json",
       "bytes": 5048
-    },
-    {
-      "slug": "european-union",
-      "label": "European Union",
-      "count": 12,
-      "path": "by-country/european-union.json",
-      "bytes": 6647
     },
     {
       "slug": "switzerland",

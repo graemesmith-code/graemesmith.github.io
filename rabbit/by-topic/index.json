@@ -4,9 +4,9 @@
     {
       "slug": "corporate-ownership-financial-records",
       "label": "Corporate, ownership & financial records",
-      "count": 228,
+      "count": 230,
       "path": "by-topic/corporate-ownership-financial-records.json",
-      "bytes": 74980
+      "bytes": 76120
     },
     {
       "slug": "procurement-contracts-public-spending",
@@ -67,9 +67,9 @@
     {
       "slug": "politics-law-archives",
       "label": "Politics, law & archives",
-      "count": 59,
+      "count": 63,
       "path": "by-topic/politics-law-archives.json",
-      "bytes": 22708
+      "bytes": 24876
     },
     {
       "slug": "enforcement-debarment-discipline",
@@ -228,9 +228,9 @@
     {
       "slug": "earth-observation-geospatial",
       "label": "Earth observation & geospatial",
-      "count": 4,
+      "count": 5,
       "path": "by-topic/earth-observation-geospatial.json",
-      "bytes": 2217
+      "bytes": 2766
     },
     {
       "slug": "environment-natural-resources",
