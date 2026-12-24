@@ -6,9 +6,9 @@
 
 ## Machine-Readable Entry Points
 - Compact full index (JSONL, 1 line per source, best for shell/Python/DuckDB): https://graemesmith.com/rabbit/sources-index.jsonl
-- Browse by country (254 slices, largest: 107.5 KB, best for web-browsing agents): https://graemesmith.com/rabbit/by-country/index.json
+- Browse by country (254 slices, largest: 127.4 KB, best for web-browsing agents): https://graemesmith.com/rabbit/by-country/index.json
 - Browse by topic (108 slices): https://graemesmith.com/rabbit/by-topic/index.json
-- Per-source detail JSON: https://graemesmith.com/rabbit/source-details/{sys_id}.json
+- Per-source detail JSON: use each row’s `detail_url` (absolute URL), e.g. https://graemesmith.com/rabbit/source-details/{sys_id}.json
 - Human directory: https://graemesmith.com/rabbit/sources/
 
 ## Access Status Values

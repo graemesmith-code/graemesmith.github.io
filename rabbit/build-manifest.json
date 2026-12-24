@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T06:35:50.265788+00:00",
+  "generated_at": "2026-12-24T16:45:48.415463+00:00",
   "raw_catalog_bytes": 9656229,
   "system_count": 1773,
   "access_point_count": 2747,
   "orphan_access_points": 0,
-  "jsonl_bytes": 622058,
-  "compression_ratio": 15.52,
+  "jsonl_bytes": 762869,
+  "compression_ratio": 12.66,
   "distinct_api_urls": 247,
   "country_slices": 254,
-  "largest_country_slice_bytes": 110074,
+  "largest_country_slice_bytes": 130501,
   "topic_slices": 108,
   "access_counts": {
     "needs_recipe": 1168,
