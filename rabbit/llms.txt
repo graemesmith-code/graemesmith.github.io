@@ -1,7 +1,7 @@
 # Rabbit Source Catalog — Agent Access Guide
-# Generated: 2027-01-01 | Sources: 1824
+# Generated: 2027-01-01 | Sources: 1846
 
-> Rabbit indexes 1824 public-interest and investigative data sources.
+> Rabbit indexes 1846 public-interest and investigative data sources.
 > Do NOT fetch the legacy 9.6 MB `/api/catalog` dump. Use the compact slices or JSONL index below.
 
 ## Machine-Readable Entry Points
