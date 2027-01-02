@@ -1,13 +1,13 @@
 # Rabbit Source Catalog — Agent Access Guide
-# Generated: 2027-01-01 | Sources: 1873
+# Generated: 2027-01-02 | Sources: 1875
 
-> Rabbit indexes 1873 public-interest and investigative data sources.
+> Rabbit indexes 1875 public-interest and investigative data sources.
 > Do NOT fetch the legacy 9.6 MB `/api/catalog` dump. Use the compact slices or JSONL index below.
 
 ## Machine-Readable Entry Points
 - Compact full index (JSONL, 1 line per source, best for shell/Python/DuckDB): https://graemesmith.com/rabbit/sources-index.jsonl
 - Browse by country (264 slices, largest: 127.5 KB, best for web-browsing agents): https://graemesmith.com/rabbit/by-country/index.json
-- Browse by topic (120 slices): https://graemesmith.com/rabbit/by-topic/index.json
+- Browse by topic (121 slices): https://graemesmith.com/rabbit/by-topic/index.json
 - Per-source detail JSON: use each row’s `detail_url` (absolute URL), e.g. https://graemesmith.com/rabbit/source-details/{sys_id}.json
 - Human directory: https://graemesmith.com/rabbit/sources/
 
